@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стих!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: url('1.gif') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+            color: #ffffff;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(10, 10, 10, 0.75); 
+            z-index: 1;
+        }
+
+
+        .note-container {
+            position: relative;
+            z-index: 2; 
+            background-color: #161616; 
+            border: 1px solid #2d2d2d;
+            width: 100%;
+            max-width: 480px; 
+            padding: 40px 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        }
+
+
+        .author-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .avatar {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border: 1px solid #3d3d3d; 
+            margin-bottom: 14px;
+            filter: grayscale(20%); 
+        }
+
+        .username {
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.2em; 
+            color: #888888;
+        }
+
+
+        .line-divider {
+            height: 1px;
+            background-color: #2d2d2d;
+            margin-bottom: 32px;
+        }
+
+
+        .poem-box {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .poem-title {
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            margin-bottom: 24px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .poem-text {
+            font-size: 15px;
+            line-height: 1.9; 
+            color: #cccccc;
+            font-weight: 400;
+            white-space: pre-line;
+            letter-spacing: 0.02em;
+        }
+
+
+        .tiles-layout {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+
+        .tile-link {
+            background-color: #222222; 
+            color: #ffffff;
+            border: 1px solid #2d2d2d;
+            padding: 16px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            text-align: left;
+            display: flex;
+            align-items: flex-end;
+            min-height: 75px;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .tile-link:hover {
+            background-color: #0078d7; 
+            border-color: #0078d7;
+        }
+
+        .tile-link:active {
+            background-color: #005a9e;
+            border-color: #005a9e;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px;
+            }
+            .note-container {
+                padding: 30px 20px;
+            }
+            .tile-link {
+                min-height: 70px;
+                padding: 12px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="note-container">
+        
+        <div class="author-box">
+            <img src="avatar.jpg" alt="@alyona_flow1" class="avatar">
+            <div class="username">@sbkrll</div>
+        </div>
+
+        <div class="line-divider"></div>
+
+        <div class="poem-box">
+            <h2 class="poem-title">Сатира Любви</h2>
+            <p class="poem-text">
+                Почему же без любви
+Мир как будто без души?
+Нету в мире красоты,
+Что сравнилась бы с твоею.
+
+Отчего ж, любовь моя,
+Ночь укрыта темным мраком?
+Что заставило тебя
+Разбудить в тиши врага?
+Чем понравился тебе
+Узник этот неизвестный?
+О чем думала тогда
+Ты в судьбе своей безмятежной?
+
+Мне так нравится с тобой
+Быть во власти мыслей нежных,
+Без тебя не станет прежней
+Жизнь, что так полна надежды.
+
+Что захочешь ты сказать,
+Если вдруг остынут чувства?
+Что покажешь ты в ответ,
+Если я усну навечно?
+Что заставит видеть свет,
+Если смысла больше нет?
+Вспомнишь ли ты наш завет,
+Что останется навечно? 
+
+            </p>
+        </div>
+
+        <div class="line-divider"></div>
+
+        <div class="tiles-layout">
+            
+            <button class="tile-link" onclick="alert('Ты моя любимая ❤️')">
+                <span>Нажми сюда</span>
+            </button>
+
+            <button class="tile-link" onclick="alert('Спасибо что ты рядом!')">
+                <span>Какой-то текст</span>
+            </button>
+
+            <button class="tile-link" onclick="alert('Я старался!')">
+                <span>мяу</span>
+            </button>
+
+            <button class="tile-link" onclick="alert('Целую тебя в твои нежные губки! 💋')">
+                <span>Поцелуй</span>
+            </button>
+
+            <button class="tile-link" onclick="alert('У тебя красивый взгляд)')">
+                <span>Посмотреть</span>
+            </button>
+
+            <button class="tile-link" onclick="alert('От тебя нету секретов)')">
+                <span>Секрет</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
